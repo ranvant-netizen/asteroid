@@ -39,6 +39,11 @@ def main():
                 log_event("player_hit")
                 print("Game over!")
                 sys.exit()
+            for shot in shots:
+                if Shot.collides_with(shot, obj):
+                    log_event("asteroid_shot")
+                    shot.kill()
+                    obj.kill()
         dt = clock.tick(60) / 1000
 
 
