@@ -43,7 +43,7 @@ def main():
                 if Shot.collides_with(shot, obj):
                     log_event("asteroid_shot")
                     shot.kill()
-                    obj.kill()
+                    obj.split()
         dt = clock.tick(60) / 1000
 
 
